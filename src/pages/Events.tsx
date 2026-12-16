@@ -617,7 +617,7 @@ export default function Events() {
   const fetchEvents = async () => {
     try {
       const { data } = await api.get('/events');
-      setDbEvents(data);
+      setDbEvents(Array.isArray(data) ? data : []);
     } catch (error) {
       console.error('Failed to fetch events:', error);
     } finally {

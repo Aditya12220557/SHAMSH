@@ -65,7 +65,7 @@ export default function Marketplace() {
   const fetchBots = async () => {
     try {
       const res = await api.get('/bots');
-      setBots(res.data);
+      setBots(Array.isArray(res.data) ? res.data : []);
     } catch (error) {
       console.error(error);
       toast.error('Failed to load bots');

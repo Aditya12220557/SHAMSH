@@ -20,7 +20,7 @@ export default function Courses() {
   const fetchCourses = async () => {
     try {
       const res = await api.get('/courses');
-      setCourses(res.data);
+      setCourses(Array.isArray(res.data) ? res.data : []);
     } catch (error) {
       console.error(error);
       toast.error('Failed to load courses');
