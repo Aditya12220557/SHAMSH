@@ -183,10 +183,10 @@ export default function EventsSection() {
               }}
             >
               <div style={{ fontSize: 40, fontWeight: 800, lineHeight: 1, color: '#fff', letterSpacing: '-0.02em' }}>
-                24
+                07
               </div>
               <div style={{ fontSize: 12, letterSpacing: '0.2em', color: '#22c55e', fontWeight: 700, marginTop: 5 }}>
-                AUG
+                FEB 2027
               </div>
             </div>
             <span
@@ -212,24 +212,24 @@ export default function EventsSection() {
                   animation: 'onlinePulse 2s infinite',
                 }}
               />
-              Upcoming · Live
+              Noida Edition 5.0
             </span>
           </div>
           <h3 style={{ fontSize: 'clamp(26px, 2.4vw, 34px)', fontWeight: 800, letterSpacing: '-0.02em', color: '#fff', margin: '0 0 14px' }}>
-            Agra Shamsh Trader Conclave 4.0
+            Shamsh Trader Conclave 5.0
           </h3>
           <p style={{ fontSize: 15, lineHeight: 1.65, color: 'rgba(255,255,255,0.6)', margin: '0 0 26px', fontWeight: 300, maxWidth: 440 }}>
-            A full day of live market breakdowns, Nifty/Bank Nifty & Crypto workshops, and networking with 300+ traders from the
-            community.
+            India&apos;s biggest trading strategy event — live trading strategies, deep-dive market sessions, and networking with
+            1,000+ expected attendees.
           </p>
           <div className="flex gap-6 flex-wrap" style={{ marginBottom: 28 }}>
             <span className="inline-flex items-center gap-2" style={{ fontSize: 13, color: 'rgba(255,255,255,0.65)' }}>
               <MapPin className="w-[15px] h-[15px]" style={{ color: '#22c55e' }} />
-              Agra, Uttar Pradesh
+              International Trade Expo Centre Limited, Noida
             </span>
             <span className="inline-flex items-center gap-2" style={{ fontSize: 13, color: 'rgba(255,255,255,0.65)' }}>
               <Clock className="w-[15px] h-[15px]" style={{ color: '#22c55e' }} />
-              10:00 — 19:00 IST
+              7 Feb 2027 · Live Strategies
             </span>
           </div>
           <div style={{ marginBottom: 26 }}>

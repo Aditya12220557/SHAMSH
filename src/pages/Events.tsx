@@ -187,38 +187,6 @@ const UPCOMING_EVENTS: UpcomingEvent[] = [
     glow: '0 0 50px rgba(34,197,94,0.10)',
   },
   {
-    _id: 'static-upcoming-1',
-    image: '/images/capability-1.jpg',
-    badgeIcon: (
-      <span
-        style={{
-          width: 7,
-          height: 7,
-          borderRadius: 999,
-          background: '#22c55e',
-          animation: 'onlinePulseEvt 2s infinite',
-          display: 'inline-block',
-        }}
-      />
-    ),
-    badgeText: 'In Person',
-    badgeColor: '#22c55e',
-    day: '24',
-    month: 'AUG',
-    title: 'Agra Shamsh Trader Conclave 4.0',
-    description:
-      'Live market breakdowns, Indian market F&O and Crypto workshops, and an evening of networking with 300+ traders.',
-    metaLocation: 'Agra, Uttar Pradesh',
-    metaTime: '10:00 — 19:00 IST',
-    status: 'AVAILABLE',
-    ticketLink: '#',
-    ctaText: 'Reserve a Seat',
-    ctaVariant: 'primary',
-    borderColor: 'rgba(34,197,94,0.35)',
-    cardBg: 'linear-gradient(160deg,rgba(34,197,94,0.10),rgba(255,255,255,0.03) 55%)',
-    glow: '0 0 50px rgba(34,197,94,0.10)',
-  },
-  {
     _id: 'static-upcoming-2',
     image: '/images/capability-4.jpg',
     badgeIcon: (
