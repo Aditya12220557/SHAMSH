@@ -4,6 +4,15 @@ import { motion, AnimatePresence } from 'framer-motion';
 
 const GLIMPSE_EVENTS = [
   {
+    name: "Agra Conclave 4.0",
+    images: [
+      "/images/events/agra-event-1.jpg",
+      "/images/events/agra-event-2.jpg",
+      "/images/events/agra-event-3.jpg",
+      "/images/events/agra-event-4.jpg",
+    ]
+  },
+  {
     name: "Patna Traders Conclave",
     images: [
       "/images/events/patna-event-6.jpg", 

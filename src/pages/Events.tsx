@@ -13,6 +13,10 @@ import { toast } from 'sonner';
 
 /* ── Film strip images (reused site assets) ── */
 const FILM_STRIP_IMAGES = [
+  '/images/events/agra-event-1.jpg',
+  '/images/events/agra-event-2.jpg',
+  '/images/events/agra-event-3.jpg',
+  '/images/events/agra-event-4.jpg',
   '/images/events/patna-event-6.jpg',
   '/images/events/patna-event-5.jpg',
   '/images/events/patna-event-1.jpg',
@@ -34,6 +38,36 @@ interface MosaicItem {
 }
 
 const MOSAIC_ITEMS: MosaicItem[] = [
+  {
+    _id: 'static-archive-agra-1',
+    image: '/images/events/agra-event-1.jpg',
+    title: 'Agra Shamsh Trader Conclave 4.0',
+    meta: '2026 · Agra Edition 4.0 · Core Team & Partners',
+    badge: 'Agra 4.0',
+    big: true,
+  },
+  {
+    _id: 'static-archive-agra-2',
+    image: '/images/events/agra-event-2.jpg',
+    title: 'Agra Conclave Leadership & Guests',
+    meta: '2026 · Agra Edition 4.0 · Main Stage',
+    delay: 80,
+  },
+  {
+    _id: 'static-archive-agra-3',
+    image: '/images/events/agra-event-3.jpg',
+    title: 'Keynote Session — Agra 4.0',
+    meta: '2026 · Agra · Strategy & Mentorship',
+    delay: 140,
+  },
+  {
+    _id: 'static-archive-agra-4',
+    image: '/images/events/agra-event-4.jpg',
+    title: 'Speaker Felicitation — Agra 4.0',
+    meta: '2026 · Agra Edition 4.0',
+    badge: 'Agra 4.0',
+    delay: 180,
+  },
   {
     _id: 'static-archive-1',
     image: '/images/events/patna-event-6.jpg',
