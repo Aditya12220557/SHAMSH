@@ -155,6 +155,38 @@ interface BackendEvent {
 
 const UPCOMING_EVENTS: UpcomingEvent[] = [
   {
+    _id: 'static-upcoming-noida-5',
+    image: '/images/capability-2.jpg',
+    badgeIcon: (
+      <span
+        style={{
+          width: 7,
+          height: 7,
+          borderRadius: 999,
+          background: '#22c55e',
+          animation: 'onlinePulseEvt 2s infinite',
+          display: 'inline-block',
+        }}
+      />
+    ),
+    badgeText: 'Noida Edition 5.0',
+    badgeColor: '#22c55e',
+    day: '07',
+    month: 'FEB 2027',
+    title: 'Shamsh Trader Conclave 5.0',
+    description:
+      "India's biggest trading strategy event — live trading strategies, deep-dive market sessions, and networking with 1,000+ expected attendees.",
+    metaLocation: 'International Trade Expo Centre Limited, Noida',
+    metaTime: '7 Feb 2027 · Live Strategies',
+    status: 'AVAILABLE',
+    ticketLink: '#',
+    ctaText: 'Reserve a Seat',
+    ctaVariant: 'primary',
+    borderColor: 'rgba(34,197,94,0.35)',
+    cardBg: 'linear-gradient(160deg,rgba(34,197,94,0.10),rgba(255,255,255,0.03) 55%)',
+    glow: '0 0 50px rgba(34,197,94,0.10)',
+  },
+  {
     _id: 'static-upcoming-1',
     image: '/images/capability-1.jpg',
     badgeIcon: (
