@@ -143,7 +143,7 @@ export default function Testimonials() {
   const fetchTestimonials = async () => {
     try {
       const res = await api.get('/testimonials');
-      setTestimonials(res.data);
+      setTestimonials(Array.isArray(res.data) ? res.data : []);
     } catch (error) {
       console.error(error);
       toast.error('Failed to fetch testimonials');

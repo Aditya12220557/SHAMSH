@@ -18,7 +18,7 @@ export default function FeaturedReport() {
   const fetchPosts = async () => {
     try {
       const { data } = await api.get('/featured-posts');
-      setPosts(data);
+      setPosts(Array.isArray(data) ? data : []);
     } catch (error) {
       console.error('Failed to fetch top reports:', error);
     }

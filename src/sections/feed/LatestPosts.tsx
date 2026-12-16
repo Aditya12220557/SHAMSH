@@ -222,7 +222,7 @@ export default function LatestPosts() {
   const fetchPosts = async () => {
     try {
       const res = await api.get('/community');
-      setPosts(res.data);
+      setPosts(Array.isArray(res.data) ? res.data : []);
     } catch (error) {
       console.error(error);
       toast.error('Failed to fetch community posts');

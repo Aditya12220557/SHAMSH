@@ -248,7 +248,7 @@ export default function PostGrid() {
   const fetchBlogs = async () => {
     try {
       const { data } = await api.get('/blogs');
-      setDbPosts(data);
+      setDbPosts(Array.isArray(data) ? data : []);
     } catch (error) {
       console.error('Failed to fetch blogs:', error);
     } finally {
